@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+   <!DOCTYPE html>
+<html lang="en">
+<link rel="stylesheet" href="Style.css">
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Reflexstore</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Climate+Crisis&display=swap" rel="stylesheet">
+<header>
+  <img src="Logo reflex.png" alt="Logo Reflexstore" class="logo">
+  <h1 class="titulo">Reflexstore</h1>
+</header>
+
+</head>
+<body>
+  
+       <nav>
+    <a href="productos.html"class="menu-item">Productos</a> |
+    <a href="Nosotros.html"class="menu-item">Nosotros</a> |
+    <a href="Obras-y-proyectos.html"class="menu-item">Obras y proyectos</a> |
+    <a href="Proveedores.html"class="menu-item">Proveedores</a> |
+    <a href="Reflexstore.html"class="menu-item">Servicios</a> |
+    </nav>
+
+    <main class="container">
+        <!-- El contenedor principal que usará CSS Grid -->
+        <div class="checkout-grid-container">
+
+            <!-- Columna Izquierda: Formularios de Datos -->
+            <div class="form-column">
+                <form action="gracias.html" method="POST">
+
+                    <!-- Sección 1: Tus Datos -->
+                    <div class="form-section">
+                        <h1>1 Tus datos</h1>
+                        <label for="nombre-personal">Nombre y apellido</label>
+                        <input type="text" id="nombre-personal" name="nombre-personal" required>
+                        
+                        <label for="correo-personal">Correo electrónico</label>
+                        <input type="email" id="correo-personal" name="correo-personal" required>
+
+                        <label for="telefono-personal">Número de teléfono</label>
+                        <input type="tel" id="telefono-personal" name="telefono-personal" required>
+                    </div>
+
+                    <!-- Sección 2: Método de Pago -->
+                    <div class="form-section">
+                        <h1>2 Selecciona tu método de pago</h1>
+                        <label for="numero-tarjeta">Detalles de la tarjeta</label>
+                        <div class="card-input-wrapper">
+                            <input type="text" id="numero-tarjeta" name="numero-tarjeta" placeholder="1234 1234 1234 1234" required>
+                            <!-- Imagen VISA/Mastercard (puedes añadirla si tienes el asset) -->
+                        </div>
+                        
+                        <div class="card-details-inline">
+                            <div>
+                                <label for="caducidad">MM/YY</label>
+                                <input type="text" id="caducidad" name="caducidad" placeholder="MM/YY" required>
+                            </div>
+                            <div>
+                                <label for="cvc">CVC</label>
+                                <input type="text" id="cvc" name="cvc" required>
+                            </div>
+                        </div>
+
+                        <label for="nombre-titular">Nombre del titular</label>
+                        <input type="text" id="nombre-titular" name="nombre-titular" required>
+
+                        <div class="inline-fields">
+                            <div>
+                                <label for="region-pago">País/región</label>
+                                <select id="region-pago" name="region-pago">
+                                    <option value="mx">México</option>
+                                    <!-- Añadir más opciones -->
+                                </select>
+                            </div>
+                            <div>
+                                <label for="cp-pago">Código Postal</label>
+                                <input type="text" id="cp-pago" name="cp-pago" required>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Sección 3: Datos de Entrega -->
+                    <div class="form-section">
+                        <h1>3 Datos de entrega</h1>
+                        <label for="nombre-envio">Nombre y apellido</label>
+                        <input type="text" id="nombre-envio" name="nombre-envio" required>
+                        
+                        <label for="telefono-envio">Número de teléfono</label>
+                        <input type="tel" id="telefono-envio" name="telefono-envio" required>
+
+                        <label for="correo-envio">Correo electrónico</label>
+                        <input type="email" id="correo-envio" name="correo-envio" required>
+                        
+                        <div class="inline-fields">
+                            <div>
+                                <label for="region-envio">País/región</label>
+                                <select id="region-envio" name="region-envio">
+                                    <option value="mx">México</option>
+                                </select>
+                            </div>
+                            <div>
+                                <label for="cp-envio">Código Postal</label>
+                                <input type="text" id="cp-envio" name="cp-envio" required>
+                            </div>
+                        </div>
+
+                        <label for="ciudad-envio">Ciudad</label>
+                        <select id="ciudad-envio" name="ciudad-envio">
+                            <option value="vhs">Villahermosa</option>
+                            <!-- Añadir más opciones -->
+                        </select>
+
+                        <label for="calle-envio">Calle</label>
+                        <input type="text" id="calle-envio" name="calle-envio" required>
+                        
+                        <label for="apartamento-envio">Apartamento, suite, etc. (Opcional)</label>
+                        <input type="text" id="apartamento-envio" name="apartamento-envio">
+                    </div>
+                    
+                    <!-- Botón de Confirmar Pago -->
+                    <button type="submit" class="pay-button">Confirmar Pago</button>
+                </form>
+            </div>
+
+            <!-- Columna Derecha: Detalles de Compra (Sidebar) -->
+            <div class="summary-column">
+                <h1>Detalles de compra</h1>
+                
+                <div class="summary-item">
+                    <img src="P1.png" alt="Tapo C510W" class="summary-item-img">
+                    <div class="item-details">
+                        <p>Tapo C510W Cámara Wifi 360º</p>
+                        <p>Pieza: 1</p>
+                    </div>
+                </div>
+
+                <!-- Detalles de Precios -->
+                <div class="price-details">
+                    <div class="price-row">
+                        <span>Subtotal</span>
+                        <span>$999</span>
+                    </div>
+                    <div class="price-row">
+                        <span>Envío</span>
+                        <span>$70</span>
+                    </div>
+                    <div class="total-row">
+                        <span>Total</span>
+                        <span>$1069</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+    
+    <footer>
+        <p>© 2025 Reflexstore</p>
+    </footer>
+</body>
+</html>

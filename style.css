@@ -1,0 +1,154 @@
+/* Fondo general */
+body {
+background-color: #add8e6;
+font-family: 'Poppins', sans-serif;
+color: #333;
+text-align: center;
+}
+<style>
+        body {
+            color: blue; /* Blanco */
+            background-color: #FFFFFF; /* Blanco */
+        }
+        
+        h1, h2, h3, h4 {
+            color: #03055B; /* Azul */
+        }
+
+        
+        a {
+            color: #0000ff; /* Azul para enlaces */
+        }
+        
+        img {
+            width: 50%; /* Ajusta el tamaño de la imagen */
+            height: auto;
+            margin: 20px auto; /* Centra la imagen */
+            display: block;
+        }
+    </style>
+
+header {
+  display: flex;
+  align-items: center;
+}
+
+.logo {
+  width: 150px;
+  margin-right: 10px;
+}
+
+.titulo {
+  font-family: Climate Crisis, sans-serif;
+  font-size: 40px;
+}
+.logo {
+  position: fixed;
+  top: 0;
+  left: 10;
+  width: 150px;
+  margin-right: 10px;
+}
+.menu-item {
+  background-color: #007bff; /* Azul */
+  color: #ffffff; /* Blanco */
+  padding: 10px 20px;
+  border-radius: 5px;
+  text-decoration: none;
+  transition: background-color 0.3s ease, font-size 0.3s ease, padding 0.3s ease;
+}
+
+.menu-item:hover {
+  background-color: #0056b3; /* Azul más oscuro */
+  font-size: 18px; /* Aumenta el tamaño del texto */
+  padding: 15px 25px; /* Aumenta el padding */
+}
+/* Encabezado */
+header {
+background-color: #0077b6;
+color: white;
+padding: 20px;
+border-radius: 10px;
+}
+/* Sección principal */
+section {
+margin-top: 20px;
+background-color: #ffffcc;
+padding: 20px;
+border: 2px solid #ffffcc;
+border-radius: 10px;
+}
+
+/* Pie de página */
+footer {
+margin-top: 20px;
+font-size: 14px;
+color: #555;
+}
+
+table {
+  margin: 0 auto;
+  text-align: center;
+}
+
+.galeria {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  grid-gap: 10px;
+}
+
+.cuadro {
+  position: relative;
+}
+
+.cuadro img {
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+  border-radius: 10px;
+}
+
+.cuadro p {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  font-size: 24px;
+  font-weight: bold;
+  color: #ffffff;
+  text-align: center;
+}
+.tienda {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 20px;
+}
+
+.producto {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  background-color: #f7f7f7;
+  padding: 20px;
+  border: 1px solid #ddd;
+  border-radius: 10px;
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+  margin-bottom: 20px;
+  width: 80%;
+}
+
+.producto img {
+  width: 200px;
+  height: 200px;
+  object-fit: cover;
+  border-radius: 10px 0 0 10px;
+}
+
+.descripcion {
+  padding: 20px;
+}
+
+.descripcion h2 {
+  margin-top: 0;
+}
